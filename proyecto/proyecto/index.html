@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador Round Robin</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Simulador Round Robin</h1>
+
+        <div class="controles">
+
+            <div>
+                <label>Nombre del programa</label>
+                <input type="text" id="nombrePrograma" placeholder="Spotify, Chrome, GTA V">
+            </div>
+
+            <div>
+                <label>Tiempo del proceso</label>
+                <input type="number" id="tiempoProceso" min="1">
+            </div>
+
+            <div>
+                <label>Quantum</label>
+                <input type="number" id="quantum" min="1" value="3">
+            </div>
+
+            <button id="agregar">Agregar</button>
+            <button id="eliminar">Eliminar</button>
+            <button id="ejecutar">Ejecutar</button>
+
+        </div>
+
+        <table id="tabla">
+
+            <thead>
+                <tr>
+                    <th>Programa</th>
+                    <th>ID</th>
+                    <th>Tiempo Total</th>
+                    <th>Tiempo Restante</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+            </tbody>
+
+        </table>
+
+        <h2>Proceso Actual</h2>
+
+        <div class="barra">
+            <div id="progreso"></div>
+        </div>
+
+        <p id="actual">Ninguno</p>
+
+        <h2>Eventos</h2>
+
+        <textarea id="eventos" readonly></textarea>
+
+        <h2>Tiempo Global</h2>
+
+        <h3 id="tiempoGlobal">0</h3>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
